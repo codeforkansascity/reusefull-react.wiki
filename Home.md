@@ -6,7 +6,9 @@ To run the code locally, use "npm run dev"
 * When you push changes up to the repository, a github action runs to build the code and deploy it to Netlify.  We the result here: https://reusefullreact.netlify.app/
 * [[Configuring MySQL on AWS RDS]]
 
-Asof 2024.9.21 here is the new REST endpoint for the list of Charity Types.  This calls an AWS Lambda written in C# that hits the actual Types table in the database to retrieve the data.  https://72m57zkngqsdsomp6ameqd2c6u0wqflv.lambda-url.us-east-2.on.aws/ 
+Asof 2024.9.21 here is the new REST endpoint for the list of Charity Types.  This calls an AWS Lambda written in C# that hits the actual Types table in the database to retrieve the data.  
+* REST API Endpoint for list of Donation Item Types: https://qg5u2h7j555msnkinngqaw2zfm0enled.lambda-url.us-east-2.on.aws/
+* REST API Endpoint for the list of Charity Types: https://72m57zkngqsdsomp6ameqd2c6u0wqflv.lambda-url.us-east-2.on.aws/ 
 
 [[AWS Lambda Programming]]
 
@@ -29,7 +31,7 @@ Here is some project management stuff to do (some already done):
 * https://learn.microsoft.com/en-us/visualstudio/javascript/tutorial-asp-net-core-with-react?view=vs-2022
 * borrow UI ideas from here: https://www.donategoodstuff.org/donate-stuff.html
 * borrow UI ideas from here: https://recyclespot.org/ 
-* get AI dev resources here: https://app.smartsheet.com/b/form/220ec8bd29e8439eab06191fe2e199a3
+* get Dell AI dev resources here: https://app.smartsheet.com/b/form/220ec8bd29e8439eab06191fe2e199a3
 * React client currently builds and autodeploys when code changes are checked in to: https://reusefullreact.netlify.app/
 
 # Items to add to project task list
@@ -52,8 +54,6 @@ Here is some project management stuff to do (some already done):
   * Search special events and drives. 
 
 # REST Endpoints
-* This is a REST Endpoint you can use for testing.  It returns a list of item categories for donations
-  * https://script.google.com/macros/s/AKfycbxBEYLmsjbGfwUa_ONZR67lOhdgLVHyH_7xoUhnYjRAKSNnCe3ru-ezbW1lJz9d0Wfj/exec
 * This is a REST Endpoint you can use for testing.  It returns a partial list of organizations
   *  https://script.google.com/macros/s/AKfycbwppj5DOvXQ3I1_OM9Npkoh5h5GGE1evJXM8c5y_dBXb7oYkzGqg_hSqAzNAEm0QkOTxA/exec
 * Organization match search results (do matching client side?)
