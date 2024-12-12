@@ -10,6 +10,7 @@ Asof 2024.9.21 here is the new REST endpoint for the list of Charity Types.  Thi
 * REST API Endpoint for list of Donation Item Types: https://qg5u2h7j555msnkinngqaw2zfm0enled.lambda-url.us-east-2.on.aws/
 * REST API Endpoint for the list of Charity Types: https://72m57zkngqsdsomp6ameqd2c6u0wqflv.lambda-url.us-east-2.on.aws/ 
 * REST API Endpoint for the items accepted by each organization: https://4nekwiwkkyz4uwidxgxuykksmq0xvuez.lambda-url.us-east-2.on.aws/ 
+* REST API Endpoint for every organization and their info: https://lrx3rtyjpiibqojpa47q2ppace0oxvlm.lambda-url.us-east-2.on.aws/
 
 [[AWS Lambda Programming]]
 
