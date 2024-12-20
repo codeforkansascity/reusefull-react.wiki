@@ -48,10 +48,17 @@ Here is some project management stuff to do (some already done):
   * Auth 0 create account.  Fill out org info. Wait for approval.
 * Phase 3 (Special events enhancements
   * Search special events and drives. 
-
+* Brain dump of todo items 2024.12.19
+  * There will be 3 sites. 1) Wordpress, 2) Search, 3) Auth/Acct maint
+  * Auth site needs
+    * Page to enter email and password to signup on Auth0 that sends confirmation email
+    * Page to allow accounts to enter and edit their profiles
+    * A page to allow Leslie to accept accounts
+  
 # REST Endpoints
 Asof 2024.12.12 here are the REST endpoints.  This calls an AWS Lambda written in C# that hits the actual Types table in the database to retrieve the data.  
 * REST API Endpoint for list of Donation Item Types: https://qg5u2h7j555msnkinngqaw2zfm0enled.lambda-url.us-east-2.on.aws/
 * REST API Endpoint for the list of Charity Types: https://72m57zkngqsdsomp6ameqd2c6u0wqflv.lambda-url.us-east-2.on.aws/ 
 * REST API Endpoint for the items accepted by each organization: https://4nekwiwkkyz4uwidxgxuykksmq0xvuez.lambda-url.us-east-2.on.aws/ 
 * REST API Endpoint for every organization and their info: https://lrx3rtyjpiibqojpa47q2ppace0oxvlm.lambda-url.us-east-2.on.aws/
+
