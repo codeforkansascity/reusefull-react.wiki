@@ -15,12 +15,11 @@ Here is some project management stuff to do (some already done):
 | - Make Rob an Admin | Paul    |     | done |
 | Invite people to slack channel | Rob    |     | in progress |
 | Add people to slack channel | Paul    |     | in progress |
-| Choose architecture | Rob    |     | React and C# Backend |
+| Choose architecture | Rob    | done | React and C# Backend |
 | Document architecture | Rob    |     |  |
-| Create initial react site | Rob    |     |  |
-| Create initial C# site | Rob    |     |  |
-| Create a Project in Github | Rob    |     |  |
-| Document architecture | Rob    |     |  |
+| Create initial react site | Rob    | | done  |
+| Create initial C# site | Rob    | AWS Lambdas  | done  |
+| Create a Project in Github | Rob    |     | done  |
 
 # Software resources
 * https://auth0.com/docs/customize/integrations/aws/aws-api-gateway-custom-authorizers
