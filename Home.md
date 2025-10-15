@@ -60,4 +60,5 @@ Asof 2024.12.12 here are the REST endpoints.  This calls an AWS Lambda written i
 * REST API Endpoint for the list of Charity Types: https://72m57zkngqsdsomp6ameqd2c6u0wqflv.lambda-url.us-east-2.on.aws/ 
 * REST API Endpoint for the items accepted by each organization: https://4nekwiwkkyz4uwidxgxuykksmq0xvuez.lambda-url.us-east-2.on.aws/ 
 * REST API Endpoint for every organization and their info: https://lrx3rtyjpiibqojpa47q2ppace0oxvlm.lambda-url.us-east-2.on.aws/
+* REST API Endpoint for the types assigned to each organization: https://ea72ghbgvxuwvy37ixyeztt5mu0uvtcm.lambda-url.us-east-2.on.aws/
 
