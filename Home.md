@@ -4,6 +4,7 @@ To run the code locally, use "npm run dev"
 
 ### DevOps
 * When you push changes up to the repository, a github action runs to build the code and deploy it to Netlify.  We the result here: https://reusefullreact.netlify.app/
+* When changes are pushed up to the repository, a github action deploys to AWS Cloudfront https://d36docloa997se.cloudfront.net/
 * [[Configuring MySQL on AWS RDS]]
 
 [[AWS Lambda Programming]]
